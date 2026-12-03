@@ -15,11 +15,7 @@ No build tools or package installation are required.
 - `script.js` — mobile navigation, dynamic year and copy interaction
 - `assets/` — reserved for your own profile photo or other assets
 
-## Personalize before publishing
-- Replace the LinkedIn destination with your actual profile URL.
-- Add your preferred professional email or contact link if you want it public.
-- Add live repository/demo links to projects as they become available.
-- Replace the letter avatar with a profile photo if desired.
+
 
 ## Notes
 Project descriptions intentionally identify concepts and work at different stages. Update each project with its current status and verified links before using this as a formal job-application portfolio.
