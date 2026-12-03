@@ -13,9 +13,7 @@ No build tools or package installation are required.
 - `index.html` — portfolio structure and content
 - `style.css` — responsive styling, layout and visual design
 - `script.js` — mobile navigation, dynamic year and copy interaction
-- `assets/` — reserved for your own profile photo or other assets
 
 
 
-## Notes
-Project descriptions intentionally identify concepts and work at different stages. Update each project with its current status and verified links before using this as a formal job-application portfolio.
+
